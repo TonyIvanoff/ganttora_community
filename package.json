@@ -1,7 +1,7 @@
 {
   "name": "ganttora",
   "private": true,
-  "license": "GPL-3.0-only",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "version": "0.2.0",
   "description": "Ganttora: a free desktop project planner (React UI + Tauri/Rust core).",
   "type": "module",

@@ -39,4 +39,5 @@ Projects are saved as `.gtra` files. Ganttora sends no usage data.
 
 Copyright (C) 2026 TonyIvanoff
 
-Ganttora is free software under the [GNU General Public License, version 3](LICENSE).
+Ganttora's source code is available under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+You may use, change and share it for any noncommercial purpose. Commercial use needs a separate licence from the author.
